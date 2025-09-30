@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>CAE Use of English – Part 3 (Word Formation)</title>
+<style>
+  :root{
+    --bg:#1e1e1e;
+    --card:#2a2a2a;
+    --ink:#f5f5f5;
+    --muted:#bbbbbb;
+    --line:#3a3a3a;
+    --accent:#ff7a1a;
+    --radius:16px;
+  }
+
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.6;
+  }
+
+  .wrap{
+    max-width:900px;
+    margin:40px auto;
+    padding:0 16px;
+  }
+
+  .card{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:clamp(16px,3vw,28px);
+    box-shadow:0 6px 24px rgba(0,0,0,.25);
+  }
+
+  h1{
+    margin-top:0;
+    font-size:clamp(1.2rem, 4vw, 1.8rem);
+    color:var(--accent);
+  }
+
+  p.instructions{
+    color:var(--muted);
+    font-size:clamp(0.9rem, 2.5vw, 1rem);
+    margin-bottom:1.5rem;
+  }
+
+  /* Text + inputs */
+  .passage{
+    margin:1.25rem 0;
+    font-size:1.05rem;
+  }
+  .gap{
+    display:inline-block;
+    min-width:9ch;
+    border-bottom:2px dotted var(--muted);
+    vertical-align:baseline;
+  }
+  .gap input{
+    width:100%;
+    border:none;
+    outline:none;
+    background:transparent;
+    color:var(--ink);
+    text-transform:uppercase;
+    letter-spacing:.5px;
+    padding:.15rem .2rem;
+    font:inherit;
+  }
+  .gap input::placeholder{ color:#909090 }
+
+  /* Grid list for the bases (0–9) */
+  .grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:12px;
+    margin:.75rem 0 0;
+  }
+  .item{
+    border:1px dashed var(--line);
+    border-radius:10px;
+    padding:10px 12px;
+    color:var(--muted);
+    font-size:.92rem;
+  }
+  .item strong{ color:var(--ink) }
+
+  /* Responsive */
+  @media (max-width:600px){
+    .passage{ font-size:1rem; line-height:1.8; }
+    .gap{ min-width:6ch; }
+  }
+
+  /* Print */
+  @media print{
+    body{ background:#fff; color:#000 }
+    .card{ background:#fff; border-color:#ddd; box-shadow:none }
+    .gap input{ color:#000; }
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>CAE Use of English – Part 3</h1>
+      <p class="instructions">
+        For questions 1–9, use the word in CAPITALS at the end of each line to form a word that fits the gap. 
+        Write one word in each box. (0) is an example.
+      </p>
+
+      <!-- Bases list -->
+      <div class="grid" aria-label="Base words">
+        <div class="item"><strong>0</strong> GROW → <em>growth</em> (given)</div>
+        <div class="item"><strong>1</strong> ANALYSE</div>
+        <div class="item"><strong>2</strong> EXPLAIN</div>
+        <div class="item"><strong>3</strong> TRANSFORM</div>
+        <div class="item"><strong>4</strong> EMPHASISE</div>
+        <div class="item"><strong>5</strong> BELIEVE</div>
+        <div class="item"><strong>6</strong> DELUDE</div>
+        <div class="item"><strong>7</strong> EFFECT</div>
+        <div class="item"><strong>8</strong> DETERIORATE</div>
+        <div class="item"><strong>9</strong> TRANSFORM</div>
+      </div>
+
+      <!-- Passage with gaps -->
+      <div class="passage">
+        Personal development is often marked by <strong>growth</strong> (0), which results from careful
+        <span class="gap"><input type="text" placeholder="1" aria-label="1: ANALYSE" /></span>
+        (1) of past experiences and a clear
+        <span class="gap"><input type="text" placeholder="2" aria-label="2: EXPLAIN" /></span>
+        (2) of goals. True
+        <span class="gap"><input type="text" placeholder="3" aria-label="3: TRANSFORM" /></span>
+        (3) occurs when individuals place strong
+        <span class="gap"><input type="text" placeholder="4" aria-label="4: EMPHASISE" /></span>
+        (4) on cultivating
+        <span class="gap"><input type="text" placeholder="5" aria-label="5: BELIEVE" /></span>
+        (5) in their own capacity to change, while avoiding
+        <span class="gap"><input type="text" placeholder="6" aria-label="6: DELUDE" /></span>
+        (6) expectations.
+        <span class="gap"><input type="text" placeholder="7" aria-label="7: EFFECT" /></span>
+        (7) strategies acknowledge the risk of
+        <span class="gap"><input type="text" placeholder="8" aria-label="8: DETERIORATE" /></span>
+        (8) if motivation declines, yet also highlight the
+        <span class="gap"><input type="text" placeholder="9" aria-label="9: TRANSFORM" /></span>
+        (9) power of consistent effort.
+      </div>
+    </div>
+  </div>
+</body>
+</html>

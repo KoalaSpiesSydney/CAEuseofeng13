@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CAE Reading and Use of English – Part 5</title>
+<style>
+  :root {
+    --bg:#1e1e1e;
+    --card:#2a2a2a;
+    --ink:#f5f5f5;
+    --muted:#bbbbbb;
+    --line:#3a3a3a;
+    --accent:#ff7a1a;
+  }
+
+  body {
+    font-family: Arial, sans-serif;
+    margin:0;
+    padding:0;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.75;
+  }
+
+  .wrap {
+    max-width:900px;
+    margin:2rem auto;
+    padding:1rem;
+  }
+
+  .card {
+    background:var(--card);
+    padding:clamp(1rem, 4vw, 2rem);
+    border-radius:12px;
+    box-shadow:0 6px 20px rgba(0,0,0,0.3);
+  }
+
+  h1 {
+    margin-top:0;
+    font-size:clamp(1.2rem, 4vw, 1.8rem);
+    color:var(--accent);
+  }
+
+  p.instructions {
+    color:var(--muted);
+    font-size:clamp(0.9rem, 2.5vw, 1rem);
+    margin-bottom:1.5rem;
+  }
+
+  .text {
+    font-size:clamp(0.95rem, 2.5vw, 1.05rem);
+    margin-bottom:2rem;
+  }
+
+  .question {
+    margin-bottom:1.5rem;
+    padding-bottom:1rem;
+    border-bottom:1px solid var(--line);
+  }
+
+  .question strong {
+    color:var(--accent);
+    display:block;
+    margin-bottom:0.5rem;
+  }
+
+  label {
+    display:block;
+    margin-left:1.25rem;
+    margin-top:0.25rem;
+    cursor:pointer;
+  }
+
+  input[type=radio] {
+    accent-color: var(--accent);
+    margin-right:0.5rem;
+  }
+
+  @media print {
+    body { background:#fff; color:#000; }
+    .card { background:#fff; box-shadow:none; border:1px solid #ccc; }
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>CAE Reading and Use of English – Part 5</h1>
+      <p class="instructions">
+        Read the text below and answer the questions (1–4). For each question, choose the answer (A, B, C or D).
+      </p>
+
+      <div class="text">
+        For decades, psychologists have debated the meaning of intelligence. Traditional views emphasised logical reasoning and mathematical skill, suggesting that intelligence could be measured reliably through standardised tests. More recent theories, however, argue that such tests may overlook essential dimensions of human ability. Howard Gardner’s theory of multiple intelligences, for example, highlights creativity, musical talent, and interpersonal skills as equally significant. Similarly, emotional intelligence has been recognised as a vital predictor of success in personal and professional life. These broader perspectives suggest that intelligence is not fixed or singular but a dynamic interplay of abilities that can develop and change over time.
+      </div>
+
+      <!-- Q1 -->
+      <div class="question">
+        <strong>1. According to the text, traditional views of intelligence mainly focused on:</strong>
+        <label><input type="radio" name="q1"> A. creativity and music</label>
+        <label><input type="radio" name="q1"> B. logical and mathematical skills</label>
+        <label><input type="radio" name="q1"> C. social and emotional ability</label>
+        <label><input type="radio" name="q1"> D. professional achievement</label>
+      </div>
+
+      <!-- Q2 -->
+      <div class="question">
+        <strong>2. What is suggested about standardised tests?</strong>
+        <label><input type="radio" name="q2"> A. They are the only reliable way to measure ability.</label>
+        <label><input type="radio" name="q2"> B. They may not capture all aspects of intelligence.</label>
+        <label><input type="radio" name="q2"> C. They are being replaced by emotional intelligence tests.</label>
+        <label><input type="radio" name="q2"> D. They show that intelligence is fixed and unchanging.</label>
+      </div>
+
+      <!-- Q3 -->
+      <div class="question">
+        <strong>3. Gardner’s theory is used in the text to illustrate:</strong>
+        <label><input type="radio" name="q3"> A. that intelligence is limited to reasoning and memory.</label>
+        <label><input type="radio" name="q3"> B. how musical ability depends on mathematics.</label>
+        <label><input type="radio" name="q3"> C. that intelligence can include non-traditional skills.</label>
+        <label><input type="radio" name="q3"> D. why standardised tests are necessary.</label>
+      </div>
+
+      <!-- Q4 -->
+      <div class="question">
+        <strong>4. What overall conclusion does the text suggest about intelligence?</strong>
+        <label><input type="radio" name="q4"> A. It is impossible to define in any meaningful way.</label>
+        <label><input type="radio" name="q4"> B. It consists of one core ability that never changes.</label>
+        <label><input type="radio" name="q4"> C. It can develop and includes multiple forms of ability.</label>
+        <label><input type="radio" name="q4"> D. It is mainly determined by professional success.</label>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
